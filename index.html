@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karczewski Studio — Security by Design</title>
+<meta name="description" content="Karczewski Studio — indie iOS development. Aplikacje z AI projektowane wokół prywatności.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#BD5B3A">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body data-hero="seal">
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Karczewski Studio">
+      <span class="monogram" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none">
+          <line x1="64" y1="42" x2="64" y2="158" stroke="var(--ink)" stroke-width="14" stroke-linecap="round"/>
+          <line x1="64" y1="100" x2="146" y2="44" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+          <line x1="64" y1="100" x2="146" y2="156" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+          <line x1="146" y1="44" x2="146" y2="156" stroke="var(--terra)" stroke-width="2.4" stroke-dasharray="1.5 7" stroke-linecap="round" opacity="0.75"/>
+          <circle cx="146" cy="44" r="11" fill="var(--terra)"/><circle cx="146" cy="44" r="4" fill="var(--hole)"/>
+          <circle cx="146" cy="156" r="11" fill="var(--terra)"/><circle cx="146" cy="156" r="4" fill="var(--hole)"/>
+          <circle cx="64" cy="100" r="11" fill="var(--terra)"/><circle cx="64" cy="100" r="4" fill="var(--hole)"/>
+        </svg>
+      </span>
+      <span class="wordmark">
+        <span class="l1">Karczewski</span>
+        <span class="l2">Studio</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Nawigacja">
+      <a href="#about" data-pl="O mnie" data-en="About">O mnie</a>
+      <a href="#portfolio" data-pl="Aplikacje" data-en="Apps">Aplikacje</a>
+      <a href="#b2b" data-pl="Współpraca" data-en="Work with me">Współpraca</a>
+      <a href="#contact" data-pl="Kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:18px;">
+      <div class="lang" role="group" aria-label="Język / Language">
+        <button data-lang="pl" class="active">PL</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" id="navToggle"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close" id="menuClose" aria-label="Zamknij">&times;</button>
+  <a href="#about" data-pl="O mnie" data-en="About">O mnie</a>
+  <a href="#portfolio" data-pl="Aplikacje" data-en="Apps">Aplikacje</a>
+  <a href="#b2b" data-pl="Współpraca" data-en="Work with me">Współpraca</a>
+  <a href="#contact" data-pl="Kontakt" data-en="Contact">Kontakt</a>
+</div>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow" data-reveal data-pl="Indie iOS Studio" data-en="Indie iOS Studio">Indie iOS Studio</span>
+        <h1 data-reveal data-delay="1">
+          <span class="lede-small" data-pl="Aplikacje z AI, zaprojektowane wokół" data-en="AI apps, designed around your">Aplikacje z AI, zaprojektowane wokół</span>
+          <span data-pl="Twojej " data-en="">Twojej </span><span class="accent" data-pl="prywatności." data-en="privacy.">prywatności.</span>
+        </h1>
+        <div class="hero-tag" data-reveal data-delay="2">
+          <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Security by Design</span>
+        </div>
+        <p class="intro" data-reveal data-delay="3" data-pl="Cześć, jestem Michał Karczewski — solo iOS developer. Projektuję i buduję aplikacje wspierane przez AI, w których bezpieczeństwo i prywatność są fundamentem, a nie dodatkiem na końcu." data-en="Hi, I'm Michał Karczewski — a solo iOS developer. I design and build AI-powered apps where security and privacy are the foundation, not an afterthought.">Cześć, jestem Michał Karczewski — solo iOS developer. Projektuję i buduję aplikacje wspierane przez AI, w których bezpieczeństwo i prywatność są fundamentem, a nie dodatkiem na końcu.</p>
+        <div class="hero-cta" data-reveal data-delay="4">
+          <a href="#portfolio" class="btn" data-pl="Zobacz aplikacje" data-en="See the apps">Zobacz aplikacje</a>
+          <a href="#b2b" class="btn btn--ghost" data-pl="Współpraca B2B" data-en="Work with me">Współpraca B2B</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal data-delay="2">
+        <div class="seal">
+          <svg class="seal-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ringpath" d="M 100,100 m -78,0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0"/></defs>
+            <text><textPath href="#ringpath" startOffset="0">SECURITY BY DESIGN · PRIVACY FIRST · KARCZEWSKI STUDIO · </textPath></text>
+          </svg>
+          <div class="seal-core">
+            <svg class="seal-glyph" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+              <line x1="64" y1="42" x2="64" y2="158" stroke="var(--ink)" stroke-width="14" stroke-linecap="round"/>
+              <line x1="64" y1="100" x2="146" y2="44" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+              <line x1="64" y1="100" x2="146" y2="156" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+              <line x1="146" y1="44" x2="146" y2="156" stroke="var(--terra)" stroke-width="2.4" stroke-dasharray="1.5 7" stroke-linecap="round" opacity="0.75"/>
+              <circle cx="146" cy="44" r="11" fill="var(--terra)"/><circle cx="146" cy="44" r="4" fill="var(--hole)"/>
+              <circle cx="146" cy="156" r="11" fill="var(--terra)"/><circle cx="146" cy="156" r="4" fill="var(--hole)"/>
+              <circle cx="64" cy="100" r="11" fill="var(--terra)"/><circle cx="64" cy="100" r="4" fill="var(--hole)"/>
+            </svg>
+            <div class="seal-pre">Karczewski</div>
+            <div class="seal-main">Studio</div>
+            <div class="seal-sub">Est. 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-index" data-reveal data-delay="2" aria-hidden="true">
+        <div class="hi-head">
+          <span class="hi-label" data-pl="W App Store" data-en="On the App Store">W App Store</span>
+          <span class="hi-rule"></span>
+        </div>
+        <ol class="hi-list">
+          <li><span class="hi-num">01</span><span class="hi-name">MoodShift</span><span class="hi-cat" data-pl="Dobrostan" data-en="Wellness">Dobrostan</span></li>
+          <li><span class="hi-num">02</span><span class="hi-name">HALT Coach</span><span class="hi-cat" data-pl="Samoregulacja" data-en="Self-check">Samoregulacja</span></li>
+          <li><span class="hi-num">03</span><span class="hi-name">Argument Coach</span><span class="hi-cat" data-pl="Komunikacja" data-en="Communication">Komunikacja</span></li>
+        </ol>
+        <div class="hi-foot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span data-pl="Każda — Security by Design" data-en="Each — Security by Design">Każda — Security by Design</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="trust" data-reveal>
+      <span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 18h2"/></svg><span data-pl="Dane na urządzeniu" data-en="On-device data">Dane na urządzeniu</span></span>
+      <span class="t-sep"></span>
+      <span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="m4.5 4.5 15 15"/></svg><span data-pl="Zero trackerów" data-en="Zero trackers">Zero trackerów</span></span>
+      <span class="t-sep"></span>
+      <span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-pl="On-device AI" data-en="On-device AI">On-device AI</span></span>
+      <span class="t-sep"></span>
+      <span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 2 2.4 7.4H22l-6 4.5 2.3 7.1-6.3-4.6L5.7 21l2.3-7.1-6-4.5h7.6L12 2Z"/></svg><span data-pl="3 aplikacje w App Store" data-en="3 apps on the App Store">3 aplikacje w App Store</span></span>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-portrait" data-reveal>
+        <img class="portrait-img" src="assets/michal.jpg" alt="Michał Karczewski" loading="lazy">
+        <span class="portrait-stamp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span data-pl="Założyciel" data-en="Founder">Założyciel</span>
+        </span>
+      </div>
+      <div class="about-body" data-reveal data-delay="1">
+        <span class="eyebrow" data-pl="O mnie" data-en="About">O mnie</span>
+        <p class="first" style="margin-top:18px;" data-pl="Jestem niezależnym deweloperem iOS. Cały proces — od pierwszego szkicu, przez projekt i kod, po publikację w App Store — prowadzę sam." data-en="I'm an independent iOS developer. I run the whole process myself — from the first sketch, through design and code, all the way to App Store release.">Jestem niezależnym deweloperem iOS. Cały proces — od pierwszego szkicu, przez projekt i kod, po publikację w App Store — prowadzę sam.</p>
+        <p data-pl="Specjalizuję się w aplikacjach wspieranych przez AI, które realnie pomagają w codziennym życiu — w samoświadomości, regulacji emocji i lepszej komunikacji. Wierzę, że narzędzia, którym powierzamy najbardziej osobiste myśli, muszą być przede wszystkim bezpieczne." data-en="I specialise in AI-assisted apps that genuinely help in everyday life — with self-awareness, emotional regulation and better communication. I believe tools we trust with our most personal thoughts must first and foremost be safe.">Specjalizuję się w aplikacjach wspieranych przez AI, które realnie pomagają w codziennym życiu — w samoświadomości, regulacji emocji i lepszej komunikacji. Wierzę, że narzędzia, którym powierzamy najbardziej osobiste myśli, muszą być przede wszystkim bezpieczne.</p>
+        <p data-pl="Dlatego każdy mój produkt powstaje według zasady „Security by Design” — prywatność i bezpieczeństwo są wpisane w architekturę od pierwszej linijki kodu, a nie doklejane na końcu." data-en="That's why every product I make follows the principle of “Security by Design” — privacy and security are built into the architecture from the very first line of code, never bolted on at the end.">Dlatego każdy mój produkt powstaje według zasady „Security by Design” — prywatność i bezpieczeństwo są wpisane w architekturę od pierwszej linijki kodu, a nie doklejane na końcu.</p>
+        <div class="sign-block">
+          <div class="sign-name">Michał Karczewski<span data-pl="Założyciel · Karczewski Studio" data-en="Founder · Karczewski Studio">Założyciel · Karczewski Studio</span></div>
+        </div>
+
+        <div class="about-values">
+          <div class="value">
+            <h4>Privacy-first</h4>
+            <p data-pl="Twoje dane zostają na urządzeniu. Bez profilowania, bez trackerów." data-en="Your data stays on your device. No profiling, no trackers.">Twoje dane zostają na urządzeniu. Bez profilowania, bez trackerów.</p>
+          </div>
+          <div class="value">
+            <h4>Security by Design</h4>
+            <p data-pl="Bezpieczeństwo wpisane w fundament — nie dodatek." data-en="Security built into the foundation — not an add-on.">Bezpieczeństwo wpisane w fundament — nie dodatek.</p>
+          </div>
+          <div class="value">
+            <h4 data-pl="Od A do Z" data-en="End to end">Od A do Z</h4>
+            <p data-pl="Pomysł, projekt, kod i publikacja — jedna osoba, pełna odpowiedzialność." data-en="Idea, design, code and release — one person, full ownership.">Pomysł, projekt, kod i publikacja — jedna osoba, pełna odpowiedzialność.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow" data-pl="Aplikacje" data-en="Apps">Aplikacje</span>
+      <h2 data-pl="Trzy aplikacje. Jeden <em>wspólny mianownik.</em>" data-en="Three apps. One <em>common denominator.</em>">Trzy aplikacje. Jeden <em>wspólny mianownik.</em></h2>
+      <p data-pl="Każda powstała według tej samej zasady — Security by Design. Prywatność nie jest funkcją premium, jest punktem wyjścia." data-en="Each one built on the same principle — Security by Design. Privacy isn't a premium feature, it's the starting point.">Każda powstała według tej samej zasady — Security by Design. Prywatność nie jest funkcją premium, jest punktem wyjścia.</p>
+    </div>
+
+    <div class="apps">
+      <article class="app-card" data-reveal style="--accent:#C8845B;">
+        <div class="app-icon">
+          <img src="assets/app-moodshift.png" alt="Ikona MoodShift" loading="lazy">
+        </div>
+        <div class="app-meta">
+          <span class="stack"><span class="stack-pre">AI Wellness Coach</span><span class="stack-main">MoodShift</span></span>
+          <p data-pl="Osobisty coach dobrostanu z AI. Pomaga zauważyć, nazwać i przesunąć nastrój dzięki krótkim, prowadzonym ćwiczeniom — w Twoim tempie i w pełnej prywatności." data-en="A personal AI wellness coach. It helps you notice, name and shift your mood through short, guided exercises — at your pace and in full privacy.">Osobisty coach dobrostanu z AI. Pomaga zauważyć, nazwać i przesunąć nastrój dzięki krótkim, prowadzonym ćwiczeniom — w Twoim tempie i w pełnej prywatności.</p>
+          <div class="app-tags">
+            <span class="tag" data-pl="Nastrój i emocje" data-en="Mood & emotion">Nastrój i emocje</span>
+            <span class="tag">AI Coach</span>
+            <span class="tag" data-pl="Dziennik" data-en="Journaling">Dziennik</span>
+          </div>
+        </div>
+        <div class="app-side">
+          <span class="secbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Security by Design</span>
+          <a class="appstore" href="https://apps.apple.com/pl/app/moodshift-ai-wellness-coach/id6761636214?l=pl" target="_blank" rel="noopener" data-store="MoodShift">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.94c-.02-2.06 1.68-3.05 1.76-3.1-.96-1.4-2.45-1.6-2.98-1.62-1.27-.13-2.48.75-3.12.75-.64 0-1.64-.73-2.7-.71-1.39.02-2.67.81-3.38 2.05-1.44 2.5-.37 6.2 1.03 8.23.68.99 1.5 2.1 2.56 2.06 1.03-.04 1.42-.66 2.66-.66 1.24 0 1.59.66 2.68.64 1.11-.02 1.81-1.01 2.49-2.01.78-1.15 1.1-2.27 1.12-2.33-.02-.01-2.15-.83-2.17-3.29M15.1 6.6c.56-.68.94-1.63.84-2.6-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.56-.86 2.48.9.07 1.83-.46 2.39-1.1"/></svg>
+            <span class="as-txt"><small data-pl="Pobierz w" data-en="Download on the">Pobierz w</small><b>App Store</b></span>
+          </a>
+        </div>
+      </article>
+
+      <article class="app-card" data-reveal data-delay="1" style="--accent:#BD5B3A;">
+        <div class="app-icon">
+          <img src="assets/app-halt.png" alt="Ikona HALT Coach" loading="lazy">
+        </div>
+        <div class="app-meta">
+          <span class="stack"><span class="stack-pre">self-check</span><span class="stack-main">HALT Coach</span></span>
+          <p data-pl="Szybki check-in oparty na metodzie HALT — Hungry, Angry, Lonely, Tired. Zanim zareagujesz impulsywnie, aplikacja pomaga zatrzymać się i zrozumieć, czego naprawdę potrzebujesz." data-en="A quick check-in based on the HALT method — Hungry, Angry, Lonely, Tired. Before you react on impulse, the app helps you pause and understand what you really need.">Szybki check-in oparty na metodzie HALT — Hungry, Angry, Lonely, Tired. Zanim zareagujesz impulsywnie, aplikacja pomaga zatrzymać się i zrozumieć, czego naprawdę potrzebujesz.</p>
+          <div class="app-tags">
+            <span class="tag" data-pl="Samoregulacja" data-en="Self-regulation">Samoregulacja</span>
+            <span class="tag" data-pl="Uważność" data-en="Mindfulness">Uważność</span>
+            <span class="tag">HALT</span>
+          </div>
+        </div>
+        <div class="app-side">
+          <span class="secbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Security by Design</span>
+          <span class="appstore appstore--soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+            <span class="as-txt"><small data-pl="Już wkrótce" data-en="Coming soon">Już wkrótce</small><b>App Store</b></span>
+          </span>
+        </div>
+      </article>
+
+      <article class="app-card" data-reveal data-delay="2" style="--accent:#8A5A3B;">
+        <div class="app-icon">
+          <img src="assets/app-argument.png" alt="Ikona Argument Coach" loading="lazy">
+        </div>
+        <div class="app-meta">
+          <span class="stack"><span class="stack-pre">the</span><span class="stack-main">Argument Coach</span></span>
+          <p data-pl="Coach trudnych rozmów z AI. Pomaga przygotować się do konfliktowej sytuacji, dobrać słowa i wyrazić swoje potrzeby spokojnie — zanim emocje wezmą górę." data-en="An AI coach for difficult conversations. It helps you prepare for a conflict, choose your words and express your needs calmly — before emotions take over.">Coach trudnych rozmów z AI. Pomaga przygotować się do konfliktowej sytuacji, dobrać słowa i wyrazić swoje potrzeby spokojnie — zanim emocje wezmą górę.</p>
+          <div class="app-tags">
+            <span class="tag" data-pl="Komunikacja" data-en="Communication">Komunikacja</span>
+            <span class="tag" data-pl="Relacje" data-en="Relationships">Relacje</span>
+            <span class="tag">AI Coach</span>
+          </div>
+        </div>
+        <div class="app-side">
+          <span class="secbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Security by Design</span>
+          <span class="appstore appstore--soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+            <span class="as-txt"><small data-pl="Już wkrótce" data-en="Coming soon">Już wkrótce</small><b>App Store</b></span>
+          </span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="b2b" class="b2b">
+  <div class="wrap">
+    <div class="b2b-panel" data-reveal>
+      <span class="eyebrow" data-pl="Współpraca B2B" data-en="Work with me">Współpraca B2B</span>
+      <h2 data-pl="Masz pomysł na aplikację? <em>Zrealizuję go od A do Z</em> i wprowadzę do App Store." data-en="Got an app idea? <em>I'll build it end to end</em> and ship it to the App Store.">Masz pomysł na aplikację? <em>Zrealizuję go od A do Z</em> i wprowadzę do App Store.</h2>
+      <p class="b2b-lead" data-pl="Od luźnego pomysłu do gotowej aplikacji w App Store. Pracujesz z jedną osobą, która rozumie cały proces — bez agencyjnego chaosu i znikających podwykonawców." data-en="From a loose idea to a finished app on the App Store. You work with one person who owns the whole process — no agency overhead, no disappearing subcontractors.">Od luźnego pomysłu do gotowej aplikacji w App Store. Pracujesz z jedną osobą, która rozumie cały proces — bez agencyjnego chaosu i znikających podwykonawców.</p>
+
+      <div class="b2b-types">
+        <article class="type-card">
+          <span class="type-kicker"><span class="tk-num">01</span><span data-pl="Z AI" data-en="With AI">Z AI</span></span>
+          <h3 data-pl="Aplikacje <em>z AI</em>" data-en="<em>AI-powered</em> apps">Aplikacje <em>z AI</em></h3>
+          <p data-pl="Integracja modeli językowych, projektowanie promptów oraz obsługa kluczy API i ich bezpieczne ukrycie (np. przez Cloudflare Workers). AI skrojone pod konkretny cel biznesowy — nie dla samego AI." data-en="Language-model integration, prompt design, and API-key handling with keys kept safely hidden (e.g. via Cloudflare Workers). AI tailored to a concrete business goal — not AI for its own sake.">Integracja modeli językowych, projektowanie promptów oraz obsługa kluczy API i ich bezpieczne ukrycie (np. przez Cloudflare Workers). AI skrojone pod konkretny cel biznesowy — nie dla samego AI.</p>
+          <ul>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="Integracja LLM i projektowanie promptów" data-en="LLM integration & prompt design">Integracja LLM i projektowanie promptów</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="Bezpieczne klucze API (Cloudflare Workers)" data-en="Secure API keys (Cloudflare Workers)">Bezpieczne klucze API (Cloudflare Workers)</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="AI skrojone pod cel biznesowy" data-en="AI tailored to your business goal">AI skrojone pod cel biznesowy</span></li>
+          </ul>
+        </article>
+        <article class="type-card">
+          <span class="type-kicker"><span class="tk-num">02</span><span data-pl="Bez AI" data-en="Without AI">Bez AI</span></span>
+          <h3 data-pl="Aplikacje <em>bez AI</em>" data-en="Apps <em>without AI</em>">Aplikacje <em>bez AI</em></h3>
+          <p data-pl="Narzędzia biznesowe — inwentaryzacja, zarządzanie, rezerwacje, CRM i wszystko inne, czego potrzebuje firma. Natywnie na iOS, bez zbędnych komplikacji." data-en="Business tools — inventory, management, reservations, CRM and whatever else your company needs. Native iOS, without unnecessary complexity.">Narzędzia biznesowe — inwentaryzacja, zarządzanie, rezerwacje, CRM i wszystko inne, czego potrzebuje firma. Natywnie na iOS, bez zbędnych komplikacji.</p>
+          <ul>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="Inwentaryzacja i zarządzanie" data-en="Inventory & management">Inwentaryzacja i zarządzanie</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="Rezerwacje i CRM" data-en="Reservations & CRM">Rezerwacje i CRM</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-10"/></svg></span><span data-pl="Natywny iOS, bez zbędnych komplikacji" data-en="Native iOS, no fuss">Natywny iOS, bez zbędnych komplikacji</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="b2b-note">
+        <p class="note-tag" data-pl="Czy z AI, czy bez — dostarczam gotową aplikację na App Store." data-en="With AI or without — I deliver a finished app on the App Store.">Czy z AI, czy bez — dostarczam gotową aplikację na App Store.</p>
+        <p class="note-body" data-pl="Nie każda aplikacja musi mieć AI. Buduję to, czego naprawdę potrzebujesz — AI dodaję tam, gdzie realnie pomaga, nie dla efektu." data-en="Not every app needs AI. I build what you actually need — I add AI where it genuinely helps, not for show.">Nie każda aplikacja musi mieć AI. Buduję to, czego naprawdę potrzebujesz — AI dodaję tam, gdzie realnie pomaga, nie dla efektu.</p>
+      </div>
+
+      <div class="b2b-steps">
+        <div class="step">
+          <span class="num">01</span>
+          <h4 data-pl="Pomysł i strategia" data-en="Idea & strategy">Pomysł i strategia</h4>
+          <p data-pl="Wspólnie doprecyzowujemy koncept, zakres i grupę odbiorców." data-en="We sharpen the concept, scope and audience together.">Wspólnie doprecyzowujemy koncept, zakres i grupę odbiorców.</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h4 data-pl="Projekt UX/UI" data-en="UX/UI design">Projekt UX/UI</h4>
+          <p data-pl="Przejrzysty, dopracowany interfejs zgodny ze standardami iOS." data-en="A clean, refined interface that follows iOS standards.">Przejrzysty, dopracowany interfejs zgodny ze standardami iOS.</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h4 data-pl="Kod i implementacja" data-en="Code & build">Kod i implementacja</h4>
+          <p data-pl="Natywna aplikacja zbudowana wokół prywatności — z AI tam, gdzie ma sens." data-en="A native app built around privacy — with AI where it makes sense.">Natywna aplikacja zbudowana wokół prywatności — z AI tam, gdzie ma sens.</p>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <h4 data-pl="Publikacja i rozwój" data-en="Launch & growth">Publikacja i rozwój</h4>
+          <p data-pl="Wprowadzenie do App Store, aktualizacje i dalsze iteracje." data-en="App Store release, updates and further iterations.">Wprowadzenie do App Store, aktualizacje i dalsze iteracje.</p>
+        </div>
+      </div>
+
+      <div class="b2b-cta">
+        <a href="#contact" class="btn" data-pl="Opowiedz mi o swoim pomyśle" data-en="Tell me about your idea">Opowiedz mi o swoim pomyśle</a>
+        <a href="#portfolio" class="btn btn--ghost" data-pl="Zobacz portfolio" data-en="See portfolio">Zobacz portfolio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-left" data-reveal>
+        <span class="eyebrow" data-pl="Kontakt" data-en="Contact">Kontakt</span>
+        <h2 data-pl="Porozmawiajmy o&nbsp;Twoim projekcie." data-en="Let's talk about your&nbsp;project.">Porozmawiajmy o&nbsp;Twoim projekcie.</h2>
+        <p class="lede" data-pl="Napisz wiadomość lub złap mnie bezpośrednio. Odpowiadam zwykle w ciągu jednego dnia roboczego." data-en="Send a message or reach me directly. I usually reply within one business day.">Napisz wiadomość lub złap mnie bezpośrednio. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+
+        <div class="contact-channels">
+          <a class="channel" href="https://www.linkedin.com/in/karczewskimichal/" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0ZM3.3 8.5h3.3V21H3.3V8.5Zm5.4 0h3.16v1.7h.05c.44-.83 1.5-1.7 3.1-1.7 3.3 0 3.9 2.17 3.9 5V21h-3.3v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.96V21H8.7V8.5Z"/></svg></span>
+            <span class="c-txt"><small>LinkedIn</small><b>Michał Karczewski</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="channel" href="/cdn-cgi/l/email-protection#80ede9e3e8e1aeebe1f2e3fae5f7f3ebe9c0e7ede1e9ecaee3efedbff3f5e2eae5e3f4bdcbefeef4e1ebf4a5b2b0f0f2fae5faa5b2b0ebe1f2e3fae5f7f3ebe9aef3f4f5e4e9ef">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span class="c-txt"><small>E-mail</small><b data-pl="Napisz wiadomość" data-en="Write a message">Napisz wiadomość</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <button class="channel channel--btn" id="phoneReveal" type="button">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L20 18v-3l-5-2-1 1.5"/><path d="M5 4a14 14 0 0 0 14 14"/></svg></span>
+            <span class="c-txt"><small data-pl="Telefon" data-en="Phone">Telefon</small><b id="phoneNum" data-pl="Kliknij, aby pokazać" data-en="Tap to reveal">Kliknij, aby pokazać</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <a class="channel" href="https://github.com/moodshift-coach" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.39.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></span>
+            <span class="c-txt"><small>GitHub</small><b>moodshift-coach</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" data-reveal data-delay="1" id="contactForm" action="https://formspree.io/f/mnjydwwn" method="POST">
+        <div class="form-row">
+          <div class="field">
+            <label for="name" data-pl="Imię" data-en="Name">Imię</label>
+            <input id="name" name="name" type="text" required data-ph-pl="Jan Kowalski" data-ph-en="John Smith" placeholder="Jan Kowalski">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="jan@firma.pl" data-ph-pl="jan@firma.pl" data-ph-en="john@company.com">
+          </div>
+        </div>
+        <div class="field">
+          <label for="subject" data-pl="Temat" data-en="Subject">Temat</label>
+          <select id="subject" name="subject">
+            <option data-pl="Nowa aplikacja od zera" data-en="New app from scratch">Nowa aplikacja od zera</option>
+            <option data-pl="Rozwój istniejącej aplikacji" data-en="Growing an existing app">Rozwój istniejącej aplikacji</option>
+            <option data-pl="Konsultacja / audyt" data-en="Consultation / audit">Konsultacja / audyt</option>
+            <option data-pl="Coś innego" data-en="Something else">Coś innego</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message" data-pl="Wiadomość" data-en="Message">Wiadomość</label>
+          <textarea id="message" name="message" required data-ph-pl="Opowiedz krótko o swoim pomyśle…" data-ph-en="Tell me briefly about your idea…" placeholder="Opowiedz krótko o swoim pomyśle…"></textarea>
+        </div>
+        <div class="form-foot">
+          <span class="priv">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3Z"/></svg>
+            <span data-pl="Twoja wiadomość trafia tylko do mnie." data-en="Your message goes to me only.">Twoja wiadomość trafia tylko do mnie.</span>
+          </span>
+          <button type="submit" class="btn" data-pl="Wyślij wiadomość" data-en="Send message">Wyślij wiadomość</button>
+        </div>
+        <p class="form-note" id="formNote" data-pl="Dziękuję! Odezwę się najszybciej jak to możliwe." data-en="Thank you! I'll get back to you as soon as possible.">Dziękuję! Odezwę się najszybciej jak to możliwe.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-mark">
+        <svg class="fmark" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <line x1="64" y1="42" x2="64" y2="158" stroke="var(--ink)" stroke-width="14" stroke-linecap="round"/>
+          <line x1="64" y1="100" x2="146" y2="44" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+          <line x1="64" y1="100" x2="146" y2="156" stroke="var(--terra)" stroke-width="11" stroke-linecap="round"/>
+          <line x1="146" y1="44" x2="146" y2="156" stroke="var(--terra)" stroke-width="2.4" stroke-dasharray="1.5 7" stroke-linecap="round" opacity="0.75"/>
+          <circle cx="146" cy="44" r="11" fill="var(--terra)"/><circle cx="146" cy="44" r="4" fill="var(--hole)"/>
+          <circle cx="146" cy="156" r="11" fill="var(--terra)"/><circle cx="146" cy="156" r="4" fill="var(--hole)"/>
+          <circle cx="64" cy="100" r="11" fill="var(--terra)"/><circle cx="64" cy="100" r="4" fill="var(--hole)"/>
+        </svg>
+        <div class="footer-mark-text">
+          <div class="l1">Karczewski</div>
+          <div class="l2">Studio</div>
+          <div class="tag">Security by Design</div>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h5 data-pl="Nawigacja" data-en="Navigate">Nawigacja</h5>
+          <a href="#about" data-pl="O mnie" data-en="About">O mnie</a>
+          <a href="#portfolio" data-pl="Aplikacje" data-en="Apps">Aplikacje</a>
+          <a href="#b2b" data-pl="Współpraca" data-en="Work with me">Współpraca</a>
+          <a href="#contact" data-pl="Kontakt" data-en="Contact">Kontakt</a>
+        </div>
+        <div class="footer-col">
+          <h5 data-pl="Aplikacje" data-en="Apps">Aplikacje</h5>
+          <a href="#portfolio">MoodShift</a>
+          <a href="#portfolio">HALT Coach</a>
+          <a href="#portfolio">Argument Coach</a>
+        </div>
+        <div class="footer-col">
+          <h5>Kontakt</h5>
+          <a href="https://www.linkedin.com/in/karczewskimichal/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="/cdn-cgi/l/email-protection#9ff2f6fcf7feb1f4feedfce5fae8ecf4f6dff8f2fef6f3b1fcf0f2a0eceafdf5fafceba2d4f0f1ebfef4ebbaadafefede5fae5baadaff4feedfce5fae8ecf4f6b1ecebeafbf6f0" data-pl="E-mail" data-en="Email">E-mail</a>
+          <a href="https://github.com/moodshift-coach" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> Karczewski Studio · Michał Karczewski</span>
+      <span data-pl="Zaprojektowane i zbudowane w Polsce 🇵🇱" data-en="Designed & built in Poland 🇵🇱">Zaprojektowane i zbudowane w Polsce 🇵🇱</span>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="ks-main.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+</body>
+</html>
